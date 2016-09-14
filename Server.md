@@ -3,19 +3,18 @@
 ### Requests: 
 
 ##### Papart initialization
-Init a camera for tracking. 
-Init a depth camera for touch. 
+* Init a camera for tracking. 
+* Init a depth camera for touch. 
 
 #### PaperScreen initialization
-Ask tracking for a PaperScreen / PaperTouchScreen. 
+* Ask tracking for a PaperScreen / PaperTouchScreen. 
 
-###
-Information to send:
+### Information to send:
 
 #### Ponctual: 
-Camera (ProjectiveDevice) Information.
+* Camera (ProjectiveDevice) Information.
 
 #### Every frame:
-PaperScreen location. 
-TouchList with the paperSceen. 
+* PaperScreen location. 
+* TouchList with the paperSceen. 
 
