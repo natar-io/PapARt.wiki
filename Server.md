@@ -1,5 +1,8 @@
 ## PapARt Server. 
 
+PapARt server is an **idea**, nothing real yet. 
+
+
 ### Requests: 
 
 ##### Papart initialization
