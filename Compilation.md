@@ -8,17 +8,15 @@ The development is now public (since September 2016), the source code is located
 
 You also need to install a few dependencies: Java8 JDK (sun recommanded), and Maven.
 
-### Download the projets : 
+### Download the library: 
 
-* [SVGExtended](https://github.com/poqudrof/SVGExtended/archive/master.zip) website: https://github.com/poqudrof/SVGExtended
 * [PapARt](https://github.com/poqudrof/PapARt/archive/master.zip) website: https://github.com/poqudrof/PapARt
 
-For each project: 
-
-In the downloaded folder, go to the project folder and compile it: 
+In the downloaded folder, go to the papart folder and compile it: 
 ``` bash
 $ cd papart/papart
 $ mvn install
+$ cd ..
 $ ./createRedist.sh
 ```
 
@@ -33,5 +31,5 @@ You **must** also download and install the [dependencies](http://jiii.fr/papart/
 
 
 ## TODO: 
-* Publish SVGExtended to Maven central or clojars. 
-* Migrate to a new continous integration service. 
+* ~~Publish SVGExtended to Maven central or clojars.~~ 
+* ~~Migrate to a new continous integration service.~~ 
