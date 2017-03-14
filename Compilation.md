@@ -5,8 +5,14 @@ The development is now public (since September 2016), the source code is located
 ## Compilation
 
 ### Dependencies
+You need to install a few dependencies: Java8 JDK (sun recommanded), and Maven.
 
-You also need to install a few dependencies: Java8 JDK (sun recommanded), and Maven.
+For the latest version, the latest javacpp, javacpp-presets, and javacv versions must be compiled. 
+
+* JavaCPP: just download and install it: `mvn install`
+* JavaCPP-presets: compile with:  `mvn install --projects mvn install --projects .,librealsense,libfreenect,libfreenect2,opencv,ffmpeg,artoolkitplus`. You also need CMake and numpy for OpenCV. 
+* JavaCV: compile with: `mvn install -P` (in progress). 
+
 
 ### Download the library: 
 
