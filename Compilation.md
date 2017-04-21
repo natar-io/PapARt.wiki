@@ -10,7 +10,7 @@ You need to install a few dependencies: Java8 JDK (sun recommanded), and Maven.
 For the latest version, the latest javacpp, javacpp-presets, and javacv versions must be compiled. 
 
 * JavaCPP: just download and install it: `mvn install`
-* JavaCPP-presets: compile with:  `mvn install --projects .,librealsense,libfreenect,libfreenect2,opencv,ffmpeg,artoolkitplus,libdc1394`. You also need CMake and numpy for OpenCV,  yasm for FFMPEG. 
+* JavaCPP-presets: compile with:  `mvn install --projects .,librealsense,libfreenect,libfreenect2,opencv,ffmpeg,artoolkitplus,libdc1394,flandmark`. You also need CMake and numpy for OpenCV,  yasm for FFMPEG.
 * JavaCV: compile with: `mvn install -Djavacpp.platform=linux-x86_64` (in progress). 
 * SVGExtended: mvn install. 
 
